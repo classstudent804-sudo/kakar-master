@@ -1,0 +1,6 @@
+{
+  "name": "Kanso Digital",
+  "description": "Web architecture and digital publishing studio crafting fast, editorial-grade websites ready for search, social sharing, and global launch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
